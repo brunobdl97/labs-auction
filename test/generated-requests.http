@@ -1,0 +1,13 @@
+###
+GET http://localhost:8080/auction?status=0
+
+###
+POST http://localhost:8080/auction
+Content-Type: application/json
+
+{
+  "product_name": "Bicicleta Mountain Bike",
+  "category": "Esportes",
+  "description": "Bicicleta usada em bom estado, revisada recentemente e sem danos estruturais.",
+  "condition": 1
+}
